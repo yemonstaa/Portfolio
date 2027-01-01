@@ -3,152 +3,155 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#2a45d8">
-<meta name="description" content="Joey Christian Bautista is a Technical Support and Infrastructure Specialist who builds desktop apps and websites. See projects, experience, and résumé.">
-<title>Joey Christian Bautista | Technical Support &amp; Infrastructure Specialist, Developer</title>
+<meta name="theme-color" content="#2f4ce0">
+<meta name="description" content="Joey Christian Bautista is a Technical Support Specialist who builds desktop apps and websites. See projects, experience, and résumé.">
+<title>Joey Christian Bautista | Technical Support Specialist and Developer</title>
 <link rel="icon" href="avatar.png">
 <link rel="preload" href="fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.classList.add('js')</script>
 <style>
 @font-face{font-family:"Mona Sans";src:url(fonts/mona-sans.woff2) format("woff2");font-weight:200 900;font-stretch:75% 125%;font-display:swap}
-@property --turn{syntax:"<angle>";inherits:true;initial-value:17deg}
 @property --mx{syntax:"<number>";inherits:true;initial-value:0}
 @property --my{syntax:"<number>";inherits:true;initial-value:0}
-:root{--cobalt:#2a45d8;--deep:#16227f;--ink:#111b4d;--muted:#4d5885;--line:#d6ddf7;--ice:#e8edff;--lamp:#8fffd0;--gap:clamp(20px,5vw,72px)}
+:root{--ground:#0c1020;--panel:#141a33;--raised:#1d2650;--unit:#222d5e;--line:#3b5284;--cobalt:#2f4ce0;--deep:#15206c;--sky:#a9baff;--text:#f0f3ff;--muted:#b9c3e8;--lamp:#8fffd0;--gap:clamp(16px,2.6vw,36px);color-scheme:dark}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:88px;-webkit-text-size-adjust:100%}
-body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.6 "Mona Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-h1,h2,h3,p,ul,ol,figure,dl,dd{margin:0;padding:0}ul,ol{list-style:none}img{display:block;max-width:100%}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:20px}
+body{margin:0;background:var(--ground);color:var(--text);font:400 15px/1.6 "Mona Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul,figure,dl,dd{margin:0;padding:0}ul{list-style:none}img{display:block;max-width:100%}[hidden]{display:none!important}
 a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:.07em}
-:focus-visible{outline:3px solid #7f93ff;outline-offset:4px;border-radius:4px}
-h1,h2,h3{font-stretch:125%;font-weight:780;letter-spacing:-.035em;line-height:1.02;text-wrap:balance}
-.wrap{width:min(1240px,100% - 2*var(--gap));margin-inline:auto}
-.skip{position:fixed;top:-80px;left:16px;z-index:9;background:#fff;color:var(--ink);padding:12px 18px;border-radius:8px}.skip:focus{top:12px}
+:focus-visible{outline:3px solid #9fb0ff;outline-offset:3px;border-radius:6px}:is(h2,h3):focus{outline:0}
+h1,h2,h3{font-stretch:125%;font-weight:780;letter-spacing:-.03em;line-height:1.06;text-wrap:balance}
+.skip{position:fixed;top:-80px;left:16px;z-index:9;background:#fff;color:#111b4d;padding:12px 18px;border-radius:8px}.skip:focus{top:12px}
 
-/* Header */
-.top{position:sticky;top:0;z-index:5;background:var(--cobalt);color:#fff}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;min-height:68px;gap:24px}
-.top a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
-.top nav a:hover,.top nav a[aria-current]{text-decoration:underline;text-decoration-thickness:2px}
-.name{font-weight:720;font-size:18px;letter-spacing:-.02em}
-.top nav{display:flex;gap:32px;font-weight:560}
+/* Header: name, headline, who I am, picture */
+.head{background:var(--cobalt) radial-gradient(50% 190% at 82% 0,#5b76ff,transparent 74%);border-radius:0 0 30px 30px;padding:0 max(var(--gap),calc((100vw - 1480px)/2 + var(--gap))) 26px}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:56px}
+.bar a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:620}.bar a:hover{text-decoration:underline}
+.bar .name{font-size:17px;line-height:1.2;font-weight:740;letter-spacing:-.02em}.bar div{display:flex;gap:22px}.bar div a{white-space:nowrap}
+.hello{display:grid;grid-template-columns:auto minmax(0,27em) auto;gap:clamp(20px,4vw,56px);align-items:center;justify-content:space-between;margin-top:4px}
+.hello h1{font-size:clamp(28px,3.5vw,50px)}.hello p{font-size:16px;color:#e6ebff;text-wrap:pretty}
+.face{width:clamp(132px,13vw,186px);height:118px;border-radius:50%;object-fit:cover;object-position:50% 46%;box-shadow:0 7px 0 #1b2f9c,0 18px 26px -8px #0b1550a6}
 
-/* Hero */
-.hero{background:var(--cobalt) radial-gradient(75% 80% at 72% 38%,#4964f4,transparent 72%);color:#fff;overflow:clip}
-.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);align-items:center;column-gap:28px;min-height:min(780px,calc(100svh - 190px))}
-.hero-grid>div:first-child{position:relative;z-index:1}
-.hero h1{font-size:clamp(46px,6.1vw,92px);line-height:.95}
-.lead{margin-top:28px;max-width:29em;font-size:19px;line-height:1.55;color:#e2e8ff}.lead strong{color:#fff;font-weight:700}
-.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
-.button{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:12px;background:#fff;color:var(--deep);font-weight:680;text-decoration:none;box-shadow:0 5px 0 #b9c5ff;transition:transform .12s,box-shadow .12s}
-.button:hover{transform:translateY(2px);box-shadow:0 3px 0 #b9c5ff}.button:active{transform:translateY(5px);box-shadow:0 0 0 #b9c5ff}
-.button.solid{background:var(--cobalt);color:#fff;box-shadow:0 5px 0 var(--deep)}.button.solid:hover{box-shadow:0 3px 0 var(--deep)}.button.solid:active{box-shadow:0 0 0 var(--deep)}
-.button.ghost{background:#2036b8;color:#fff;box-shadow:0 5px 0 #14247f}.button.ghost:hover{box-shadow:0 3px 0 #14247f}.button.ghost:active{box-shadow:0 0 0 #14247f}
-.place{margin-top:26px;font-size:15px;color:#d3dbff}
-.rack{position:relative;align-self:stretch;min-height:600px;margin:0 max(-140px,(min(1240px,100vw - 2*var(--gap)) - 100vw)/2) 0 0;touch-action:pan-y;user-select:none}
-.rack img,.rack canvas{position:absolute;inset:0;width:100%;height:100%}
-.rack img{object-fit:contain;transition:opacity .4s;pointer-events:none}.rack canvas{opacity:0;transition:opacity .3s}
-.rack.is-live img{opacity:0}.rack.is-live canvas{opacity:1}
-.picks{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0 24px;padding-bottom:28px}
-.picks a{display:block;padding:14px 0 16px;text-decoration:none;border-top:3px solid #6d84ff;height:100%}
-.picks a:hover,.picks a.is-open{border-color:#fff}.picks a:hover strong{text-decoration:underline}
-.picks strong{display:block;font-weight:680;line-height:1.3}.picks span{display:block;font-size:15px;line-height:1.4;color:#d3dbff;margin-top:4px}
+/* Left menu: a server rack. The open section's drawer is pulled out. */
+.shell{display:grid;grid-template-columns:224px minmax(0,1fr);align-items:start;max-width:1480px;margin-inline:auto}
+.rack{position:sticky;top:0;display:flex;flex-direction:column;gap:8px;padding:22px 0 20px var(--gap);margin-right:-8px;z-index:2}
+.rack a{position:relative;display:flex;align-items:center;gap:11px;min-height:44px;padding:0 14px;border-radius:9px;background:var(--unit);text-decoration:none;font-weight:640;box-shadow:inset 0 1px 0 #ffffff1f,0 4px 0 #121838;transition:transform .32s cubic-bezier(.2,.9,.3,1.15),background .2s,box-shadow .32s}
+.rack a::before,.status::before{content:"";width:8px;height:8px;border-radius:3px;background:#56659f;flex:none}
+.rack a::after{content:"";width:28px;height:5px;border-radius:3px;background:#7f8fcd;margin-left:auto}
+.rack a:hover{background:#2e3d80;transform:translateX(4px)}
+.rack a[aria-current]{z-index:1;background:var(--cobalt);transform:perspective(800px) translate3d(10px,-2px,34px);box-shadow:inset 0 1px 0 #ffffff40,0 7px 0 var(--deep),0 14px 14px -8px #000a}
+.rack a[aria-current]::before,.status::before{background:var(--lamp);box-shadow:0 0 9px var(--lamp)}.rack a[aria-current]::after{background:#e9edff}
+.status{display:grid;grid-template-columns:auto 1fr;gap:0 11px;align-items:center;margin-top:10px;padding:13px 14px;border-radius:9px;background:#080b18;box-shadow:inset 0 0 0 1px #2b3a72;font-size:14px;line-height:1.45;color:var(--muted)}
+.status strong{color:var(--lamp);font-weight:640}.status span{grid-column:1/-1}.status strong+span{margin-top:5px}.only-phone{display:none!important}
 
-/* Sections */
-.section{overflow-x:clip;padding-block:clamp(72px,9vw,128px)}.section+.section{padding-top:0}
-.section h2{font-size:clamp(38px,5vw,68px)}
-.sub{margin-top:16px;max-width:36em;color:var(--muted);font-size:19px}
+/* Content box */
+.side{padding:22px var(--gap) 32px;overflow-x:clip}
+.content{border:1px solid var(--line);border-radius:18px;background:var(--panel);padding:clamp(18px,2.2vw,30px);min-height:505px;container-type:inline-size}
+.panel+.panel{margin-top:64px}.js .panel+.panel{margin-top:0}
+.panel>h2{font-size:clamp(25px,2.3vw,32px)}.sub{margin-top:8px;max-width:52em;color:var(--muted)}
+@media(prefers-reduced-motion:no-preference){.js :is(.panel,.work,.overview){animation:in .28s ease-out}@keyframes in{from{opacity:0;transform:translateY(8px)}}}
 
-/* Projects: screenshots on thick panels that turn to face you as you scroll */
-.work{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7.4fr);gap:clamp(32px,6vw,88px);align-items:center;margin-top:clamp(72px,9vw,136px);--side:-1}
-.work:nth-of-type(even){grid-template-columns:minmax(0,7.4fr) minmax(0,5fr);--side:1}.work:nth-of-type(even) .stage{order:-1}
-.work h3{font-size:clamp(28px,3vw,42px)}
-.state{margin-top:12px;font-weight:620;color:var(--cobalt)}
-.work-copy>p:not(.state,.made){margin-top:18px}
-.work-copy ul{margin-top:18px;display:grid;gap:10px;color:var(--muted)}
-.work-copy li{padding-left:22px;position:relative}.work-copy li::before{content:"";position:absolute;left:0;top:.55em;width:9px;height:9px;border-radius:3px;background:var(--cobalt)}
-.made{margin-top:20px;font-size:15px;color:var(--muted)}
-.work .button,.work .note{margin-top:26px}.note{color:var(--muted);font-size:15px}
-.stage{perspective:1700px;perspective-origin:50% 35%;padding:9% 7% 0;background:linear-gradient(var(--ice),#f5f7ff);border-radius:28px;min-width:0;transition:--mx .35s ease-out,--my .35s ease-out}
-.rig{position:relative;aspect-ratio:16/10.6;transform-style:preserve-3d;transform:rotateX(calc(8deg - var(--my)*5deg)) rotateY(calc(var(--turn)*var(--side) + var(--mx)*7deg))}
-.slab{position:absolute;display:block;transform-style:preserve-3d;border-radius:var(--r);--r:12px;transform:translate3d(0,0,var(--z))}
+/* Projects: five tiles first, then one project at a time */
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
+.tile{display:flex;flex-direction:column;border-radius:14px;background:var(--raised);text-decoration:none;overflow:hidden;box-shadow:inset 0 0 0 1px #33427f,0 5px 0 #0e1430;transition:transform .2s,box-shadow .2s}
+.pic{display:block;position:relative;flex:1;aspect-ratio:16/7.5;overflow:hidden;background:linear-gradient(#3c52c4,#26336f);perspective:900px}
+.pic img{position:absolute;left:9%;top:13%;width:96%;max-width:none;height:auto;border-radius:8px;transform:rotateX(7deg) rotateY(-17deg);transform-origin:0 50%;box-shadow:-9px 9px 0 #1a2763,-16px 22px 30px #0008;transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.tile .words{display:grid;gap:1px;padding:13px 16px 15px}.tile strong{font-size:17px;font-weight:720;letter-spacing:-.015em;line-height:1.3}.tile .words>span{color:var(--muted)}.tile .why{display:none}.tile .kind{color:var(--sky)!important;font-size:14px;font-weight:600}
+.tile:hover{transform:translateY(-3px);box-shadow:inset 0 0 0 1px #6d84ff,0 8px 0 #0e1430}.tile:hover strong{text-decoration:underline;text-underline-offset:.2em}.tile:is(:hover,:focus-visible) .pic img{transform:rotateX(2deg) rotateY(-4deg) translateX(-2%)}
+@container(min-width:761px){.tile:first-child{grid-column:span 2;flex-direction:row-reverse}.tile:first-child .pic{aspect-ratio:auto;flex:1.7}.tile:first-child .words{flex:1;align-content:center;gap:3px;padding:20px}.tile .why{display:block!important;margin-top:10px}.tile:first-child strong{font-size:21px}.tile:first-child .pic img{top:10%}}
+.work{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6.4fr);gap:26px clamp(24px,4cqi,44px);align-items:center;margin-top:22px}
+.overview~.work{margin-top:56px}.js .overview~.work{margin-top:22px}
+.work h3{font-size:clamp(23px,7.6cqi,32px)}.state{margin-top:8px;font-weight:620;color:var(--sky)}
+.work-copy>p:not(.state,.made,.note){margin-top:12px;font-size:16px}
+.work-copy ul{margin-top:14px;display:grid;gap:8px;color:var(--muted)}
+.work-copy li{padding-left:18px;position:relative}.work-copy li::before{content:"";position:absolute;left:0;top:.55em;width:7px;height:7px;border-radius:2px;background:#6a83ff}
+.made,.note{margin-top:14px;font-size:14px;color:var(--muted)}
+.back{grid-column:1/-1;justify-self:start;order:-2;display:inline-flex;align-items:center;min-height:44px;margin:-10px 0 -14px;font-weight:620;color:var(--sky)}
+.one>h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.js .one .work{margin-top:0}
+.steps{grid-column:1/-1;display:flex;justify-content:flex-end;border-top:1px solid #2c3a6e;padding-top:8px}.steps a{display:inline-flex;align-items:center;min-height:44px;font-weight:640;color:var(--sky)}
+.button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:10px;background:#fff;color:#16227f;font-weight:680;text-decoration:none;box-shadow:0 4px 0 #93a5f5;transition:transform .12s,box-shadow .12s}
+.button:hover{transform:translateY(2px);box-shadow:0 2px 0 #93a5f5}.button:active{transform:translateY(4px);box-shadow:0 0 0 #93a5f5}
+.button.solid{background:var(--cobalt);color:#fff;box-shadow:0 4px 0 var(--deep);margin-top:18px}.button.solid:hover{box-shadow:0 2px 0 var(--deep)}.button.solid:active{box-shadow:0 0 0 var(--deep)}
+.stage{perspective:1700px;perspective-origin:50% 35%;padding:9% 7% 0;background:linear-gradient(#3348ae,#202b60);border-radius:18px;min-width:0;transition:--mx .35s ease-out,--my .35s ease-out}
+.rig{position:relative;aspect-ratio:16/10.6;transform-style:preserve-3d;transform:rotateX(calc(8deg - var(--my)*5deg)) rotateY(calc(-15deg + var(--mx)*7deg))}
+.slab{position:absolute;display:block;transform-style:preserve-3d;border-radius:var(--r);--r:11px;transform:translate3d(0,0,var(--z))}
 .slab img{width:100%;height:auto;border-radius:inherit;position:relative;backface-visibility:hidden}
-.slab i{position:absolute;inset:0;border-radius:inherit;background:#22359f;transform:translateZ(calc(var(--n)*-2.6px))}
-.slab i:last-of-type{box-shadow:0 34px 60px 6px #1626804d}
-.main{left:0;top:0;width:100%;--z:0px}
-.behind{width:76%;top:-9%;--z:-150px}.work .behind{left:calc(12% + var(--side)*-22%)}
-.phone,.card{width:21%;bottom:2%;--z:120px;--r:18px}.phone{left:81%}
-.phone img{border:6px solid #131d66}.card{width:26%;left:-6%;bottom:-3%}
-.strip{width:66%;left:38%;bottom:-2%;--z:90px}
-.stage figcaption{position:relative;padding:22px 0;font-size:15px;color:var(--muted)}
-@supports (animation-timeline:view()){@media(prefers-reduced-motion:no-preference){
-.stage{animation:face linear both;animation-timeline:view();animation-range:entry 10% contain 45%}@keyframes face{from{--turn:42deg}to{--turn:17deg}}}}
+.slab i{position:absolute;inset:0;border-radius:inherit;background:#5a73f5;transform:translateZ(calc(var(--n)*-2.6px))}
+.slab i:last-of-type{box-shadow:0 30px 50px 4px #05081a99}
+.main{left:0;top:0;width:100%;--z:0px}.behind{width:76%;top:-9%;left:32%;--z:-150px}
+.phone,.card{width:21%;bottom:2%;--z:110px;--r:16px}.phone{left:80%}.phone img{border:5px solid #0c1233}
+.card{width:26%;left:-5%;bottom:-3%}.strip{width:66%;left:37%;bottom:-2%;--z:90px}
+.stage figcaption{position:relative;padding:14px 0;font-size:14px;color:#d3dbfb}
+.more{margin-top:34px;padding-top:24px;border-top:1px solid #2c3a6e}.more h3{font-size:21px}
+.pairs{display:grid;grid-template-columns:1fr 1fr;gap:18px clamp(24px,4cqi,44px);margin-top:16px}
+.pairs dt{font-weight:700;font-size:16px}.pairs dd{margin-top:3px;color:var(--muted)}.pairs dt a{color:var(--sky)}
 
-.more{margin-top:clamp(80px,10vw,144px)}.more h3{font-size:clamp(26px,2.6vw,34px)}
-.more dl{display:grid;grid-template-columns:1fr 1fr;gap:36px clamp(32px,6vw,88px);margin-top:28px}
-.more dt{font-weight:700;font-size:19px}.more dd{margin-top:6px;color:var(--muted)}
-
-/* Experience and About */
-.jobs{margin-top:48px}
-.job{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,8fr);gap:12px 32px;padding-block:36px;border-top:1px solid var(--line)}
-.job h3{font-size:clamp(22px,2.2vw,28px)}.job .role{margin-top:6px;font-weight:600;color:var(--cobalt)}
-.dates{color:var(--muted);padding-top:2px}.job ul{margin-top:16px;display:grid;gap:8px;color:var(--muted);list-style:disc;padding-left:1.1em}
-.about{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,8fr);gap:32px}
-.me{perspective:900px}.me .slab{position:relative;width:168px;margin:32px 0 0 8px;--r:24px;transform:rotateX(8deg) rotateY(26deg)}.me .slab i:last-of-type{box-shadow:0 18px 36px 2px #16268040}
-.about-copy{max-width:44em;display:grid;gap:18px}.about-copy .big{font-size:clamp(22px,2.4vw,30px);line-height:1.3;font-weight:620;letter-spacing:-.02em;text-wrap:balance}
-.facts{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;margin-top:40px;padding-top:36px;border-top:1px solid var(--line)}
-.facts h3{font-size:19px;letter-spacing:-.02em}.facts p{margin-top:10px;color:var(--muted);font-size:16px}.facts a{color:var(--cobalt);font-weight:620;white-space:nowrap}
-
-/* Contact */
-.contact{background:var(--cobalt) radial-gradient(60% 120% at 85% 0,#4964f4,transparent 70%);color:#fff}
-.contact .wrap{padding-block:clamp(72px,9vw,120px) 28px}
-.contact h2{font-size:clamp(40px,6.1vw,88px);max-width:12em}
-.contact .lead{margin-top:22px}
-.links{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:32px}.links a,.links span{display:inline-flex;align-items:center;min-height:44px}
-.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;margin-top:72px;padding-top:20px;border-top:1px solid #6d84ff;font-size:15px;color:#dbe2ff}.foot a{display:inline-flex;align-items:center;min-height:44px;margin-block:-10px}
+/* Other sections */
+.jobs{margin-top:18px}.job{display:grid;grid-template-columns:minmax(0,2.4fr) minmax(0,8fr);gap:8px 24px;padding-block:20px;border-top:1px solid #2c3a6e}
+.job h3{font-size:20px}.job .role{margin-top:4px;font-weight:600;color:var(--sky)}.dates{color:var(--muted)}
+.job ul{margin-top:10px;display:grid;gap:5px;color:var(--muted);list-style:disc;padding-left:1.1em}
+.split{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(24px,5cqi,56px);margin-top:16px;align-items:start}
+.about-copy{display:grid;gap:12px;font-size:16px}.about-copy .big{font-size:22px;line-height:1.3;font-weight:640;letter-spacing:-.02em;text-wrap:balance}
+.glance{display:grid;gap:12px;padding:18px 20px;border-radius:12px;background:var(--raised)}.glance dt{font-size:14px;color:var(--muted)}.glance dd{font-weight:620}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:18px}.facts h3{font-size:17px;letter-spacing:-.02em}.facts p{margin-top:6px;color:var(--muted)}
+.proof{margin-top:30px}.proof>h3{font-size:21px}.proof dl{margin-top:12px}.proof dl div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:2px 24px;padding-block:11px;border-top:1px solid #2c3a6e}.proof dt{font-weight:640}.proof dd{color:var(--muted)}.proof a{color:var(--sky)}
+.study{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4cqi,40px);margin-top:20px;align-items:start}.study h3{font-size:18px}.study p{margin-top:6px;color:var(--muted)}.study a{display:block}.study img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+#contact .button,#github .button{margin-top:20px}#github .pairs{grid-template-columns:repeat(3,minmax(0,1fr))}
+.foot{margin-top:16px;font-size:14px;color:var(--muted)}
 
 /* Full-size screenshot */
-.viewer{border:0;padding:0;background:none;max-width:none;max-height:none;margin:auto}
-.viewer::backdrop{background:#0b1350e6}
-.viewer img{max-width:94vw;max-height:84vh;width:auto;height:auto;border-radius:12px}
-.viewer form{display:flex;justify-content:center;margin-top:16px}.viewer button{font:inherit;font-weight:680;border:0;cursor:pointer}
+.viewer{border:0;padding:0;background:none;max-width:none;max-height:none;margin:auto}.viewer::backdrop{background:#060919eb}
+.viewer img{max-width:94vw;max-height:84vh;width:auto;height:auto;border-radius:12px}.viewer form{display:flex;justify-content:center;margin-top:16px}.viewer button{font:inherit;font-weight:680;border:0;cursor:pointer}
 
-@media(max-width:1000px){
- .hero-grid{grid-template-columns:minmax(0,1fr);min-height:0;padding-top:40px}.rack{min-height:0;height:min(112vw,600px);margin:0 calc(-.6*var(--gap))}
- .hero h1{font-size:clamp(44px,11.6vw,92px)}
- .picks{grid-template-columns:1fr 1fr}
- .work,.work:nth-of-type(even){grid-template-columns:minmax(0,1fr)}.work:nth-of-type(even) .stage{order:0}
- .facts{grid-template-columns:1fr 1fr}}
-@media(max-width:640px){
- html{scroll-padding-top:64px}body{font-size:16px}
- .top{top:-48px}.top .wrap{flex-direction:column;align-items:stretch;gap:0}.name{min-height:48px!important;font-size:17px}.top nav{justify-content:space-between;gap:8px;font-size:15px;min-height:48px;align-items:center}
- .hero-grid{padding-top:28px}.lead,.sub{font-size:17px}.actions .button{flex:1 1 0;padding:0 14px;white-space:nowrap}
- .picks{grid-template-columns:1fr}.picks a{border-top-width:1px;padding:12px 0}
- .stage{padding:12% 7% 0;border-radius:20px;perspective:900px}.slab{--r:7px}.phone,.card,.strip{--r:9px;--z:50px}.phone img{border-width:3px}.behind{--z:-80px}
- .more dl,.job,.about,.facts{grid-template-columns:minmax(0,1fr)}.more dl{gap:26px}.job{padding-block:28px}.dates{order:-1}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,::before,::after{transition:none!important}}
-@media print{.rack,.picks,.actions,.stage{display:none}.hero,.contact,.top{background:none;color:#000}.lead,.place{color:#000}}
+@container(max-width:760px){.tiles{grid-template-columns:1fr 1fr}.tile:first-child{grid-column:1/-1}.work{grid-template-columns:minmax(0,1fr)}.stage{order:-1}}
+@container(max-width:600px){.pairs,#github .pairs,.job,.facts,.study,.split{grid-template-columns:minmax(0,1fr)}.job{gap:4px}.proof dl div{grid-template-columns:minmax(0,1fr)}}
+@container(max-width:460px){.tiles{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){
+ .hello{grid-template-columns:minmax(0,1fr) auto;gap:12px 20px}.hello h1{font-size:clamp(28px,5.4vw,46px)}.hello p{grid-column:1/-1;grid-row:2;max-width:44em}
+ .shell{grid-template-columns:minmax(0,1fr)}
+ .rack{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:0;padding:12px var(--gap) 13px;background:var(--ground);border-bottom:1px solid var(--line)}
+ .rack a{padding:0 4px;justify-content:center;font-stretch:88%;gap:7px}.rack a::after,.status{display:none}.rack a:hover{transform:none}
+ .rack a[aria-current]{transform:none;box-shadow:inset 0 1px 0 #ffffff40,0 5px 0 var(--deep)}.only-phone{display:flex!important}
+ .side{padding-top:16px}.content{scroll-margin-top:134px;min-height:0}html{scroll-padding-top:134px}}
+@media(max-width:640px){body{font-size:16px}.head{border-radius:0 0 24px 24px;padding-bottom:20px}.bar div{gap:16px;font-size:15px}.only-wide{display:none!important}
+ .face{width:104px;height:78px;box-shadow:0 5px 0 #1b2f9c}.hello{gap:10px 12px}.hello h1{font-size:clamp(19px,5.9vw,34px)}.rack a{font-size:15px}
+ .content{border-radius:14px}.stage{padding:12% 7% 0;border-radius:14px;perspective:900px}.slab{--r:7px}.phone,.card,.strip{--r:8px;--z:50px}.phone img{border-width:3px}.behind{--z:-80px}}
+@media(max-width:520px){.rack a::before{display:none}}
+@media(max-width:359px){.rack a{font-size:14px;font-stretch:78%}.face{width:80px;height:62px}}
+@media(prefers-reduced-motion:reduce){*,::before,::after{transition:none!important}}
+@media print{.rack,.stage,.tiles,.steps,.button,.face{display:none}.shell{display:block}.panel[hidden]{display:block!important}.work[hidden],.overview[hidden]{display:block!important}body,.head,.content{background:none;color:#000}}
 </style>
 </head>
-<body id="top">
+<body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="top"><div class="wrap"><a class="name" href="#top">Joey Christian Bautista</a>
-<nav aria-label="Main navigation"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#about">About</a><a href="#contact">Contact</a></nav></div></header>
-<main id="main">
-<section class="hero" aria-labelledby="hero-title"><div class="wrap">
-<div class="hero-grid"><div><h1 id="hero-title">Practical software. Reliable systems.</h1>
-<p class="lead">I’m <strong>Joey Christian Bautista</strong>, a Technical Support and Infrastructure Specialist. I support game server and VPS customers, and I build desktop apps and websites.</p>
-<div class="actions"><a class="button" href="#projects">See projects</a><a class="button ghost" href="resume-2026.pdf?v=20261227" target="_blank" rel="noopener">View résumé</a></div>
-<p class="place">Zamboanga City, Philippines. Open to freelance and full-time work.</p></div>
-<div class="rack" aria-hidden="true"><img src="projects/rack.webp" width="1660" height="1520" alt=""></div></div>
-<nav class="picks" aria-label="Featured projects"><a href="#case-chickenrunnerpos" data-shot="projects/pos-register.webp" data-label="ChickenRunnerPOS"><strong>ChickenRunnerPOS</strong><span>Point of sale for a food shop</span></a>
-<a href="#case-yemspace" data-shot="projects/yemspace-home.webp" data-label="YemSpace"><strong>YemSpace</strong><span>13 free online tools</span></a>
-<a href="#case-chickenrunner-site" data-shot="projects/chicken-runner-home.webp" data-label="Chicken Runner"><strong>Chicken Runner</strong><span>Restaurant website</span></a>
-<a href="#case-yemlabs" data-shot="projects/studio-review.webp" data-label="Agent Studio"><strong>Agent Studio</strong><span>Workbench for AI coding tools</span></a>
-<a href="#case-pterocontrol" data-shot="projects/control-server.webp" data-label="Server Control"><strong>Server Control</strong><span>Game server controls for Windows</span></a></nav>
-</div></section>
-<section class="section" id="projects" aria-labelledby="projects-title"><div class="wrap"><h2 id="projects-title">Projects</h2><p class="sub">Three Windows apps and two live websites, plus a game network, a prototype, and a few Discord bots. Select any screenshot to see it full size.</p>
+<header class="head"><div class="bar"><a class="name" href="#projects">Joey Christian Bautista</a><div><a class="only-wide" href="resume-2026.pdf?v=20270102" target="_blank" rel="noopener">Résumé</a><a href="mailto:yemonstaa@gmail.com">Email me</a></div></div>
+<div class="hello"><h1>Practical software.<br>Reliable systems.</h1><p>I’m a Technical Support Specialist and Developer. I support game server and VPS customers, and I build desktop apps and websites.</p><img class="face" src="avatar.png" width="300" height="300" alt="Joey’s pixel avatar"></div></header>
+<div class="shell">
+<nav class="rack" aria-label="Sections"><a href="#projects">Projects</a>
+<a href="#experience">Experience</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#education">Education</a>
+<a href="#github">GitHub</a>
+<a href="#contact">Contact</a>
+<a class="only-phone" href="resume-2026.pdf?v=20270102" target="_blank" rel="noopener">Résumé</a>
+<p class="status"><strong>Open to work</strong><span>Freelance and full-time</span><span>Zamboanga City,<br>Philippines</span></p></nav>
+<main class="side" id="main">
+<div class="content">
+<section class="panel" id="projects" aria-labelledby="projects-title"><h2 id="projects-title" tabindex="-1">Projects</h2>
+<div class="overview"><p class="sub">Three Windows apps and two live websites. Pick one to see how it works.</p>
+<div class="tiles"><a class="tile" href="#case-chickenrunnerpos"><span class="pic"><img src="projects/pos-register.webp" width="1920" height="1200" alt="" decoding="async"></span><span class="words"><strong>ChickenRunnerPOS</strong><span>Point of sale for a food shop</span><span class="kind">Windows app</span><span class="why">A small food shop needs checkout, stock, and receipts to keep working when the internet doesn’t.</span></span></a>
+<a class="tile" href="#case-yemspace"><span class="pic"><img src="projects/yemspace-home.webp" width="1920" height="1200" alt="" decoding="async"></span><span class="words"><strong>YemSpace</strong><span>14 free online tools</span><span class="kind">Live website</span></span></a>
+<a class="tile" href="#case-chickenrunner-site"><span class="pic"><img src="projects/chicken-runner-home.webp" width="1920" height="1200" alt="" decoding="async"></span><span class="words"><strong>Chicken Runner</strong><span>Restaurant website</span><span class="kind">Live website</span></span></a>
+<a class="tile" href="#case-yemlabs"><span class="pic"><img src="projects/studio-review.webp" width="1920" height="1200" alt="" decoding="async" loading="lazy"></span><span class="words"><strong>Agent Studio</strong><span>Workbench for AI coding tools</span><span class="kind">Windows app, public source</span></span></a>
+<a class="tile" href="#case-pterocontrol"><span class="pic"><img src="projects/control-server.webp" width="1920" height="1200" alt="" decoding="async" loading="lazy"></span><span class="words"><strong>Server Control</strong><span>Game server controls for Windows</span><span class="kind">Windows app, public source</span></span></a></div>
+<div class="more"><h3>Other work</h3><dl class="pairs"><div id="case-minefront"><dt>MineFront Network</dt><dd>Live at <strong>play.minefront.net</strong>. A Minecraft network with a proxy, hub, Survival, and Skyblock, run on Pterodactyl, Paper, and Linux.</dd></div>
+<div id="case-pos-android"><dt>ChickenRunnerPOS for Android</dt><dd>Prototype, still being tested and not used for real sales. A phone and tablet register with offline checkout, split payments, and refunds, built with React and Capacitor.</dd></div>
+<div id="case-yemlabs-bot"><dt>YemLabs Discord Bot</dt><dd>Member verification, support tickets with transcripts, and moderation tools.</dd></div>
+<div id="case-donkey"><dt>DonkeyVerifier and DonkeyLogger</dt><dd>Discord bots for one-click role verification and for logging message, channel, role, and voice activity.</dd></div></dl></div></div>
 <article class="work" id="case-chickenrunnerpos">
-<div class="work-copy"><h3>ChickenRunnerPOS</h3><p class="state">Windows app, version 1.0.32</p><p>A small food shop needs checkout, stock, and receipts to keep working when the internet doesn’t. This register runs from a local database and uploads when it can.</p>
+<a class="back" href="#projects">Back to all projects</a>
+<div class="work-copy"><h3 tabindex="-1">ChickenRunnerPOS</h3><p class="state">Windows app, version 1.0.32</p><p>A small food shop needs checkout, stock, and receipts to keep working when the internet doesn’t. This register runs from a local database and uploads when it can.</p>
 <ul><li>Cashier and admin roles, barcode scanning, held orders, tables, and cash or GCash checkout.</li>
 <li>Stock tracking, low-stock alerts, protected voids and refunds, reports, CSV import and export, and local backups.</li>
 <li>Thermal receipt printing, plus optional branch reporting and catalog sync through a Node.js and MySQL service.</li></ul>
@@ -156,19 +159,24 @@ h1,h2,h3{font-stretch:125%;font-weight:780;letter-spacing:-.035em;line-height:1.
 <figure class="stage"><div class="rig"><a class="slab behind" href="projects/pos-dashboard.webp"><img src="projects/pos-dashboard.webp" width="1600" height="1000" alt="ChickenRunnerPOS dashboard with daily sales, transactions, and a weekly sales chart" loading="lazy" decoding="async"></a>
 <a class="slab main" href="projects/pos-register.webp"><img src="projects/pos-register.webp" width="1920" height="1200" alt="ChickenRunnerPOS register with a product grid, stock labels, and an order ready to charge" loading="lazy" decoding="async"></a>
 <a class="slab phone" href="projects/pos-android.webp"><img src="projects/pos-android.webp" width="780" height="1689" alt="Android prototype of the register on a phone" loading="lazy" decoding="async"></a></div><figcaption>Shown with sample data. The phone is the Android prototype.</figcaption></figure>
+<nav class="steps" aria-label="More projects"><a href="#case-yemspace">Next: YemSpace</a></nav>
 </article>
 <article class="work" id="case-yemspace">
-<div class="work-copy"><h3>YemSpace</h3><p class="state">Live at yemonsta.space</p><p>Resumes, invoices, budgets, forms, event pages, and a small website of your own usually mean a separate site for each. YemSpace puts them in one free account.</p>
-<ul><li>13 tools. Invoices, QR codes, image tools, and grades work without signing up.</li>
+<a class="back" href="#projects">Back to all projects</a>
+<div class="work-copy"><h3 tabindex="-1">YemSpace</h3><p class="state">Live at yemonsta.space</p><p>Resumes, invoices, budgets, forms, event pages, and a small website of your own usually mean a separate site for each. YemSpace puts them in one free account, and builds to order when someone needs more.</p>
+<ul><li>14 tools, from invoices to notes and flashcards. Invoices, QR codes, image tools, and grades work without signing up.</li>
 <li>A site builder that gives each person their own yemonsta.space address, with public, friends-only, or private access and earlier versions to go back to.</li>
+<li>A Commissions page for quotes on websites, web apps, Discord bots, and Minecraft projects, plus monthly Discord bot hosting.</li>
 <li>I run the server it lives on, with daily database backups, optional two-step sign-in, and no ads or third-party trackers.</li></ul>
 <p class="made">Built with React and Vite.</p><a class="button solid" href="https://yemonsta.space/" target="_blank" rel="noopener">Visit YemSpace</a></div>
-<figure class="stage"><div class="rig"><a class="slab behind" href="projects/yemspace-invoice.webp"><img src="projects/yemspace-invoice.webp" width="1600" height="1000" alt="YemSpace Invoice Maker with a form beside a live invoice preview" loading="lazy" decoding="async"></a>
-<a class="slab main" href="projects/yemspace-home.webp"><img src="projects/yemspace-home.webp" width="1920" height="1200" alt="YemSpace homepage with the headline Free tools for everyone and tool cards around a planet" loading="lazy" decoding="async"></a>
-<a class="slab phone" href="projects/yemspace-phone.webp"><img src="projects/yemspace-phone.webp" width="780" height="1688" alt="YemSpace homepage on a phone" loading="lazy" decoding="async"></a></div><figcaption>The invoice shows the site’s own example.</figcaption></figure>
+<figure class="stage"><div class="rig"><a class="slab behind" href="projects/yemspace-commissions.webp"><img src="projects/yemspace-commissions.webp" width="1600" height="1000" alt="YemSpace Commissions page with the headline Have it built for you" loading="lazy" decoding="async"></a>
+<a class="slab main" href="projects/yemspace-home.webp"><img src="projects/yemspace-home.webp" width="1920" height="1200" alt="YemSpace homepage with the headline Make it yourself, or have it built, beside 3D models of its tools" loading="lazy" decoding="async"></a>
+<a class="slab phone" href="projects/yemspace-phone.webp"><img src="projects/yemspace-phone.webp" width="780" height="1688" alt="YemSpace homepage on a phone" loading="lazy" decoding="async"></a></div><figcaption>The home page, the Commissions page, and the phone view.</figcaption></figure>
+<nav class="steps" aria-label="More projects"><a href="#case-chickenrunner-site">Next: Chicken Runner</a></nav>
 </article>
 <article class="work" id="case-chickenrunner-site">
-<div class="work-copy"><h3>Chicken Runner website</h3><p class="state">Live at chickenrunner.website</p><p>The public site for a chicken shop in Zamboanga City. Customers can check the menu, find the shop, and message the team from their phone.</p>
+<a class="back" href="#projects">Back to all projects</a>
+<div class="work-copy"><h3 tabindex="-1">Chicken Runner website</h3><p class="state">Live at chickenrunner.website</p><p>The public site for a chicken shop in Zamboanga City. Customers can check the menu, find the shop, and message the team from their phone.</p>
 <ul><li>A 3D chicken burger you can rotate and pull apart, drawn on canvas without a 3D library.</li>
 <li>English and Filipino versions, a filterable menu, and a menu QR code.</li>
 <li>Installs like an app and keeps directions available offline.</li></ul>
@@ -176,55 +184,104 @@ h1,h2,h3{font-stretch:125%;font-weight:780;letter-spacing:-.035em;line-height:1.
 <figure class="stage"><div class="rig"><a class="slab main" href="projects/chicken-runner-home.webp"><img src="projects/chicken-runner-home.webp" width="1920" height="1200" alt="Chicken Runner homepage with the headline Dip. Eat. Repeat. beside a basket of chicken fingers" loading="lazy" decoding="async"></a>
 <a class="slab card" href="projects/chicken-runner-burger.webp"><img src="projects/chicken-runner-burger.webp" width="780" height="936" alt="Chicken burger drawn in 3D with buttons to rotate it and separate its layers" loading="lazy" decoding="async"></a>
 <a class="slab phone" href="projects/chicken-runner-phone.webp"><img src="projects/chicken-runner-phone.webp" width="780" height="1688" alt="Chicken Runner homepage on a phone" loading="lazy" decoding="async"></a></div><figcaption>The home page, its 3D burger, and the phone view.</figcaption></figure>
+<nav class="steps" aria-label="More projects"><a href="#case-yemlabs">Next: Agent Studio</a></nav>
 </article>
 <article class="work" id="case-yemlabs">
-<div class="work-copy"><h3>YemLabs Agent Studio</h3><p class="state">Version 0.6.5, public source, MIT license</p><p>AI coding tools spread work across terminals, notes, and chats. This local-first workbench keeps each project’s context in one place and lets you review proposed edits before they’re applied.</p>
+<a class="back" href="#projects">Back to all projects</a>
+<div class="work-copy"><h3 tabindex="-1">YemLabs Agent Studio</h3><p class="state">Version 0.6.5, public source, MIT license</p><p>AI coding tools spread work across terminals, notes, and chats. This local-first workbench keeps each project’s context in one place and lets you review proposed edits before they’re applied.</p>
 <ul><li>Diff Review accepts or rejects Codex edits by file or by hunk, and checkpoints restore supported files.</li>
 <li>Opens Claude Code or Codex in a project terminal with its brief and recent notes, then saves a short recap when the session closes.</li>
 <li>Build, Clean, Debug, and Test actions for Gradle and Maven projects.</li></ul>
 <p class="made">Built with Electron, React, TypeScript, SQLite.</p><a class="button solid" href="https://github.com/yemonstaa/YemLabs-Studio" target="_blank" rel="noopener">View the source</a></div>
 <figure class="stage"><div class="rig"><a class="slab behind" href="projects/studio-home.webp"><img src="projects/studio-home.webp" width="1600" height="1000" alt="YemLabs Agent Studio command center" loading="lazy" decoding="async"></a>
 <a class="slab main" href="projects/studio-review.webp"><img src="projects/studio-review.webp" width="1920" height="1200" alt="YemLabs Agent Studio Diff Review showing three proposed changes with accept and reject controls" loading="lazy" decoding="async"></a></div><figcaption>Shown with a demo project.</figcaption></figure>
+<nav class="steps" aria-label="More projects"><a href="#case-pterocontrol">Next: Server Control</a></nav>
 </article>
 <article class="work" id="case-pterocontrol">
-<div class="work-copy"><h3>Pterodactyl Server Control</h3><p class="state">Released December 2026, public source, MIT license</p><p>Restarting a game server usually means opening the panel, finding the server, and waiting for the console. This app and desktop widget put those controls one click away.</p>
+<a class="back" href="#projects">Back to all projects</a>
+<div class="work-copy"><h3 tabindex="-1">Pterodactyl Server Control</h3><p class="state">Released December 2026, public source, MIT license</p><p>Restarting a game server usually means opening the panel, finding the server, and waiting for the console. This app and desktop widget put those controls one click away.</p>
 <ul><li>Power buttons, live console, CPU, memory and disk usage, and backups you can create and download.</li>
 <li>All servers in one view, with Minecraft player counts read directly from each server.</li>
 <li>Listens only on your PC and uses a client API key, never an admin key.</li></ul>
 <p class="made">Built with Node.js, JavaScript, PowerShell, WPF, Pterodactyl API.</p><a class="button solid" href="https://github.com/yemonstaa/pterodactyl-server-control" target="_blank" rel="noopener">View the source</a></div>
 <figure class="stage"><div class="rig"><a class="slab main" href="projects/control-server.webp"><img src="projects/control-server.webp" width="1920" height="1200" alt="Pterodactyl Server Control with server stats, power buttons, live console, and backups" loading="lazy" decoding="async"></a>
 <a class="slab strip" href="projects/control-all.webp"><img src="projects/control-all.webp" width="1600" height="373" alt="All servers in one view with player counts and power buttons" loading="lazy" decoding="async"></a></div><figcaption>Shown with demo servers.</figcaption></figure>
+<nav class="steps" aria-label="More projects"><a href="#case-chickenrunnerpos">Next: ChickenRunnerPOS</a></nav>
 </article>
-<div class="more"><h3>Other work</h3><dl><div id="case-minefront"><dt>MineFront Network</dt><dd>Live at <strong>play.minefront.net</strong>. A Minecraft network with a proxy, hub, Survival, and Skyblock, run on Pterodactyl, Paper, and Linux.</dd></div>
-<div id="case-pos-android"><dt>ChickenRunnerPOS for Android</dt><dd>Prototype, still being tested and not used for real sales. A phone and tablet register with offline checkout, split payments, and refunds, built with React and Capacitor.</dd></div>
-<div id="case-yemlabs-bot"><dt>YemLabs Discord Bot</dt><dd>Member verification, support tickets with transcripts, and moderation tools.</dd></div>
-<div id="case-donkey"><dt>DonkeyVerifier and DonkeyLogger</dt><dd>Discord bots for one-click role verification and for logging message, channel, role, and voice activity.</dd></div></dl></div></div></section>
-<section class="section" id="experience" aria-labelledby="experience-title"><div class="wrap"><h2 id="experience-title">Experience</h2><div class="jobs">
-<article class="job"><p class="dates"><time datetime="2026-12">Dec 2026</time> – Present</p><div><h3>EUGameHost</h3><p class="role">Technical Support and Infrastructure Specialist</p><ul><li>Handle game server and VPS customer support through tickets.</li>
+</section>
+<section class="panel" id="experience" aria-labelledby="experience-title"><h2 id="experience-title" tabindex="-1">Experience</h2>
+<div class="jobs">
+<article class="job"><p class="dates"><time datetime="2026-12">Dec 2026</time> – Present</p><div><h3>EUGameHost</h3><p class="role">Technical Support Specialist</p><ul><li>Handle game server and VPS customer support through tickets.</li>
+<li>Answer pre-sales questions about game server, VPS, and dedicated server plans, and handle ticket escalation.</li>
 <li>Diagnose startup failures and crashes by reading server logs, startup commands, and Java/JVM settings.</li>
 <li>Identify mod and plugin conflicts and version mismatches, and guide customers through configuration changes.</li></ul></div></article>
-<article class="job"><p class="dates"><time datetime="2026-06">Jun 2026</time> – <time datetime="2026-12">Dec 2026</time></p><div><h3>EnderHost</h3><p class="role">Technical Support and Infrastructure Specialist</p><ul><li>Troubleshot game server crashes and startup failures through client support tickets.</li>
+<article class="job"><p class="dates"><time datetime="2026-06">Jun 2026</time> – <time datetime="2026-12">Dec 2026</time></p><div><h3>EnderHost</h3><p class="role">Technical Support Specialist</p><ul><li>Troubleshot game server crashes and startup failures through client support tickets.</li>
 <li>Fixed Java runtime, JVM setting, and startup command problems.</li>
 <li>Resolved plugin dependency and version conflicts and helped clients set up custom server configurations.</li></ul></div></article>
 <article class="job"><p class="dates"><time datetime="2025-09">Sep 2025</time> – <time datetime="2026-12">Dec 2026</time></p><div><h3>Small Business &amp; B2B Solutions</h3><p class="role">IT Troubleshooter</p><ul><li>Diagnosed hardware, software, and network issues for internal staff and business clients.</li>
+<li>Handled management work, including monitoring systems, guiding IT staff, and instructing employees.</li>
 <li>Deployed and maintained client hardware and software, including updates, repairs, and configuration.</li>
-<li>Responded to support requests to help minimize operational downtime.</li></ul></div></article></div></div></section>
-<section class="section" id="about" aria-labelledby="about-title"><div class="wrap about"><div class="me"><h2 id="about-title">About</h2><div class="slab"><img src="avatar.png" width="220" height="220" alt="Joey’s pixel avatar" loading="lazy"></div></div>
-<div class="about-copy"><p class="big">Curious about how things work. Focused on making them work better.</p>
+<li>Responded to support requests to help minimize operational downtime.</li></ul></div></article></div>
+</section>
+<section class="panel" id="about" aria-labelledby="about-title"><h2 id="about-title" tabindex="-1">About</h2>
+<div class="split"><div class="about-copy"><p class="big">Curious about how things work. Focused on making them work better.</p>
 <p>My work sits between software development and hands-on IT support. I support game server and VPS customers at EUGameHost. Until December 2026, I also handled IT support for small businesses and their clients.</p>
 <p>I build tools for everyday workflows and online communities, and I’m continuing to develop my skills through personal projects, practical support work, and my studies in information technology.</p></div>
-<div class="facts" id="skills"><div><h3>Development</h3><p>TypeScript, JavaScript, Java, SQL, React, Electron, Node.js, SQLite, Paper plugins, Discord.js, PowerShell, Git</p></div>
-<div><h3>Systems</h3><p>Linux and Windows Server, Pterodactyl, game servers and VPS, JVM configuration, network diagnostics</p></div>
-<div><h3>Support</h3><p>Ticket-based support, log analysis, mod and plugin conflicts, hardware diagnostics, client deployments</p></div>
-<div id="education"><h3>Education</h3><p>BS in Information Technology, Zamboanga City State Polytechnic University, 2024 – Present</p><p id="certificates">Certificate: Introduction to SQL, SoloLearn, October 21, 2026. <a href="certificates/sololearn-introduction-to-sql.jpg" target="_blank" rel="noopener">View certificate</a></p></div></div></div></section>
-</main>
-<footer class="contact" id="contact"><div class="wrap"><h2>Let’s build something useful.</h2><p class="lead">Have a project in mind or a role to discuss? I’m open to freelance work and full-time opportunities.</p>
-<div class="actions"><a class="button" href="mailto:yemonstaa@gmail.com">Email yemonstaa@gmail.com</a></div>
-<div class="links"><a href="https://github.com/yemonstaa" target="_blank" rel="noopener">GitHub</a><a href="https://discord.gg/PSdNBpTeCv" target="_blank" rel="noopener">Join the Discord server</a><span>Discord: zeeeeeeeeeeee__</span></div>
-<div class="foot"><p>© 2026 Joey Christian Bautista. Built in the Philippines.</p><a href="#top">Back to top</a></div></div></footer>
+<dl class="glance"><div><dt>Working at</dt><dd>EUGameHost</dd></div><div><dt>Studying</dt><dd>BS in Information Technology</dd></div><div><dt>Based in</dt><dd>Zamboanga City, Philippines</dd></div><div><dt>Open to</dt><dd>Freelance and full-time work</dd></div></dl></div>
+</section>
+<section class="panel" id="skills" aria-labelledby="skills-title"><h2 id="skills-title" tabindex="-1">Skills</h2>
+<div class="facts"><div><h3>Development</h3><p>TypeScript, JavaScript, Java, SQL, React, Electron, Node.js, SQLite, Paper plugins, Discord.js, PowerShell, Git</p></div>
+<div><h3>Systems</h3><p>Linux and Windows Server, Pterodactyl, TCAdmin, WHMCS, game servers and VPS, JVM configuration, network diagnostics</p></div>
+<div><h3>Support</h3><p>Ticket-based support, pre-sales questions, escalation, log analysis, mod and plugin conflicts, hardware diagnostics, client deployments</p></div></div>
+<div class="proof"><h3>Where I’ve used them</h3><dl><div><dt>Electron, React, and TypeScript</dt><dd><a href="#case-chickenrunnerpos">ChickenRunnerPOS</a>, <a href="#case-yemlabs">Agent Studio</a></dd></div>
+<div><dt>SQL and SQLite</dt><dd><a href="#case-chickenrunnerpos">ChickenRunnerPOS</a>, <a href="#case-yemlabs">Agent Studio</a>, and a <a href="#certificates">SoloLearn certificate</a></dd></div>
+<div><dt>Node.js</dt><dd><a href="#case-chickenrunnerpos">ChickenRunnerPOS</a> branch reporting, <a href="#case-pterocontrol">Server Control</a></dd></div>
+<div><dt>HTML, CSS, and JavaScript</dt><dd><a href="#case-chickenrunner-site">Chicken Runner website</a></dd></div>
+<div><dt>PowerShell</dt><dd><a href="#case-pterocontrol">Server Control</a></dd></div>
+<div><dt>Linux, Paper, and Pterodactyl</dt><dd><a href="#case-minefront">MineFront Network</a></dd></div>
+<div><dt>Log analysis and JVM settings</dt><dd><a href="#experience">EUGameHost and EnderHost</a></dd></div></dl></div>
+</section>
+<section class="panel" id="education" aria-labelledby="education-title"><h2 id="education-title" tabindex="-1">Education</h2>
+<div class="study"><div><h3>BS in Information Technology</h3><p>Zamboanga City State Polytechnic University</p></div>
+<div id="certificates"><h3>Introduction to SQL</h3><p>SoloLearn certificate, October 21, 2026</p><p><a href="certificates/sololearn-introduction-to-sql.jpg" target="_blank" rel="noopener"><img src="certificates/sololearn-introduction-to-sql.jpg" width="1536" height="1084" alt="SoloLearn Introduction to SQL certificate. Opens full size." loading="lazy"></a></p></div></div>
+</section>
+<section class="panel" id="github" aria-labelledby="github-title"><h2 id="github-title" tabindex="-1">GitHub</h2>
+<p class="sub">My public projects, with source code you can read and build.</p>
+<dl class="pairs"><div><dt><a href="https://github.com/yemonstaa/YemLabs-Studio" target="_blank" rel="noopener">YemLabs Agent Studio</a></dt><dd>A Windows workbench for AI coding tools. TypeScript, MIT license.</dd></div>
+<div><dt><a href="https://github.com/yemonstaa/pterodactyl-server-control" target="_blank" rel="noopener">Pterodactyl Server Control</a></dt><dd>A Windows app and desktop widget for game servers. JavaScript and PowerShell, MIT license.</dd></div>
+<div><dt><a href="https://github.com/yemonstaa/Portfolio" target="_blank" rel="noopener">This portfolio</a></dt><dd>Plain HTML, CSS, and JavaScript, hosted on GitHub Pages.</dd></div></dl>
+<a class="button" href="https://github.com/yemonstaa" target="_blank" rel="noopener">See my GitHub profile</a>
+</section>
+<section class="panel" id="contact" aria-labelledby="contact-title"><h2 id="contact-title" tabindex="-1">Contact</h2>
+<p class="sub">Have a project in mind or a role to discuss? I’m open to freelance work and full-time opportunities.</p>
+<a class="button" href="mailto:yemonstaa@gmail.com">Email yemonstaa@gmail.com</a>
+<div class="proof"><dl><div><dt>Discord server</dt><dd><a href="https://discord.gg/PSdNBpTeCv" target="_blank" rel="noopener">Join the server</a></dd></div><div><dt>Discord username</dt><dd>zeeeeeeeeeeee__</dd></div><div><dt>GitHub</dt><dd><a href="https://github.com/yemonstaa" target="_blank" rel="noopener">github.com/yemonstaa</a></dd></div><div><dt>Résumé</dt><dd><a href="resume-2026.pdf?v=20270102" target="_blank" rel="noopener">Open the PDF</a></dd></div><div><dt>Time zone</dt><dd>Philippine time (UTC+8)</dd></div></dl></div>
+</section>
+</div>
+<footer class="foot">© 2026 Joey Christian Bautista. Built in the Philippines.</footer>
+</main></div>
 <dialog class="viewer" aria-label="Screenshot"><img alt=""><form method="dialog"><button class="button">Close</button></form></dialog>
 <script>
 (function(){
+  // One section at a time, and inside Projects either the tiles or one project.
+  // Without JavaScript everything is simply listed in order.
+  var panels=document.querySelectorAll('.panel'),works=document.querySelectorAll('.work'),menu=document.querySelectorAll('.rack a[href^="#"]');
+  var overview=document.querySelector('.overview'),content=document.querySelector('.content');
+  function show(moved){
+    var id=decodeURIComponent(location.hash.slice(1)),target=id&&document.getElementById(id);
+    if(moved&&id==='main')return;
+    var open=target&&target.closest('.panel')||panels[0],work=target&&target.closest('.work');
+    panels.forEach(function(p){p.hidden=p!==open;});
+    works.forEach(function(w){w.hidden=w!==work;});overview.hidden=!!work;panels[0].classList.toggle('one',!!work);
+    menu.forEach(function(a){if(a.hash==='#'+open.id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
+    if(target&&target!==open&&!work){target.scrollIntoView({block:'center'});return;}
+    if(!moved&&!work)return;
+    var top=content.getBoundingClientRect().top;
+    if(top<0||top>innerHeight*.6)content.scrollIntoView();
+    if(moved)(work?work.querySelector('h3'):open.querySelector('h2')).focus({preventScroll:true});
+  }
+  addEventListener('hashchange',function(){show(true);});show(false);
+
   // Panel thickness: stacked layers behind each screenshot.
   document.querySelectorAll('.slab').forEach(function(slab){
     for(var n=1;n<=8;n++){var layer=document.createElement('i');layer.style.setProperty('--n',n);slab.append(layer);}
@@ -246,13 +303,7 @@ h1,h2,h3{font-stretch:125%;font-weight:780;letter-spacing:-.035em;line-height:1.
     if(!slab||innerWidth<700||e.ctrlKey||e.metaKey||e.shiftKey)return;
     e.preventDefault();full.src=slab.href;full.alt=slab.querySelector('img').alt;viewer.showModal();
   });
-  var links=document.querySelectorAll('.top nav a');
-  var seen=new IntersectionObserver(function(entries){entries.forEach(function(entry){
-    if(entry.isIntersecting)links.forEach(function(a){if(a.hash==='#'+entry.target.id)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');});
-  });},{rootMargin:'-20% 0px -70% 0px'});
-  document.querySelectorAll('.hero,.section[id],.contact').forEach(function(s){seen.observe(s);});
 })();
 </script>
-<script type="module" src="scene.js"></script>
 </body>
 </html>
